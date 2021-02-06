@@ -9,3 +9,5 @@ Flyingfox themes almost entirety of firefox using 14 main colors.
 - accent, red, yellow, green
 
 <p align="center"><img width="500" src="https://github.com/akshat46/FlyingFox/blob/v0.1/img/palette.png"></p>
+
+Light theme uses same colors but reverses their usage. 
