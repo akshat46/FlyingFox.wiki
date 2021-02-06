@@ -19,3 +19,9 @@ First of all, download flyingfox from release page.
   - Either paste `treestyletab/custom.css` in the text area at the bottom 
   - or select "Load from File" and select `treestyletab/custom.css`
 <p align="center"><img width="500" src="https://github.com/akshat46/FlyingFox/blob/v0.1/img/doc-tst-css.png"></p>
+
+### Sidebar Hover
+<p align="center"><img width="500" src="https://github.com/akshat46/FlyingFox/blob/v0.1/img/demo-hover.gif"</p>
+
+### Sidebar Static
+<p align="center"><img width="500" src="https://github.com/akshat46/FlyingFox/blob/v0.1/img/demo-static.gif"</p>
