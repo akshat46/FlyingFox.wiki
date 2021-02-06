@@ -2,7 +2,7 @@ First of all, download flyingfox from release page.
 
 ## userChrome
 
-- Go to about:config and set toolkit.legacyUserProfileCustomizations.stylesheets to true. 
+- extract and copy `/user.js` file to your profile directory.
 - extract and copy `chrome/` directory in your userprofile folder. If you don't know where your profile directory is, type `about:support` in firefox urlbar and hit enter > look for `Profile Directory`. 
 
 <p align="center"><img width="500" src="https://github.com/akshat46/FlyingFox/blob/v0.1/img/doc-profile-dir.png"></p>
