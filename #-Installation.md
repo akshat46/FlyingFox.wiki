@@ -20,8 +20,12 @@ First of all, download flyingfox from release page.
   - or select "Load from File" and select `treestyletab/custom.css`
 <p align="center"><img width="500" src="https://github.com/akshat46/FlyingFox/blob/v0.1/img/doc-tst-css.png"></p>
 
+Here's what the different types of sidebars do: 
+
 ### Sidebar Hover
 <p align="center"><img width="500" src="https://github.com/akshat46/FlyingFox/blob/v0.1/img/demo-hover.gif"</p>
+<p align="center">Takes up the least space, expands when hovered.</p>
 
 ### Sidebar Static
 <p align="center"><img width="500" src="https://github.com/akshat46/FlyingFox/blob/v0.1/img/demo-static.gif"</p>
+<p align="center">Permanently expanded. Can be toggled with a shortcut. ( `ctrl+shift+a` > TST > right top cogwheel > extension shortcuts)</p>
