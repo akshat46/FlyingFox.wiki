@@ -11,7 +11,7 @@ First of all, download flyingfox from release page.
 
 - install treestyletab from [here](https://addons.mozilla.org/en-US/firefox/addon/tree-style-tab/)
 - press `ctrl+shift+a`and go to treestyletab preferences.
-- Appearance > text direction > **select `left side` if you're using static sidebar, and `right side` if hover sidebar**. 
+- Appearance > Sidebar Position > **select `left side` if you're using static sidebar, and `right side` if hover sidebar**. 
 <p align="center"><img width="500" src="https://github.com/akshat46/FlyingFox/blob/v0.1/img/doc-tst-direction.png"></p>
 - Appearance > themes > `No Decoration` 
 <p align="center"><img width="500" src="https://github.com/akshat46/FlyingFox/blob/v0.1/img/doc-tst-theme.png"></p>
