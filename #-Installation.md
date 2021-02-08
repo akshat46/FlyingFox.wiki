@@ -11,13 +11,14 @@ First of all, download flyingfox from release page.
 
 - install treestyletab from [here](https://addons.mozilla.org/en-US/firefox/addon/tree-style-tab/)
 - press `ctrl+shift+a`and go to treestyletab preferences.
-- Appearance > Sidebar Position > **select `left side` if you're using static sidebar, and `right side` if hover sidebar**. 
+- Appearance > Sidebar Position > ~~select `left side` if you're using static sidebar, and `right side` if hover sidebar~~ **Make sure "Left Side" is selected**. 
 <p align="center"><img width="500" src="https://github.com/akshat46/FlyingFox/blob/v0.1/img/doc-tst-direction.png"></p>
 - Appearance > themes > `No Decoration` 
 <p align="center"><img width="500" src="https://github.com/akshat46/FlyingFox/blob/v0.1/img/doc-tst-theme.png"></p>
+- Use `treestyletab/config.css` if you want static sidebar, and `treestyletab/config-hover.css` for hover sidebar.
 - Advanced > Extra style rule > 
-  - Either paste `treestyletab/custom.css` in the text area at the bottom 
-  - or select "Load from File" and select `treestyletab/custom.css`
+  - Either paste your chosen css in the text area at the bottom 
+  - or select "Load from File" and select the respective tst css file.
 <p align="center"><img width="500" src="https://github.com/akshat46/FlyingFox/blob/v0.1/img/doc-tst-css.png"></p>
 
 Here's what the different types of sidebars do: 
