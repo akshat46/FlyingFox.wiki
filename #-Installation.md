@@ -15,7 +15,13 @@ First of all, download flyingfox from release page.
 <p align="center"><img width="500" src="https://github.com/akshat46/FlyingFox/blob/v0.1/img/doc-tst-direction.png"></p>
 - Appearance > themes > `No Decoration` 
 <p align="center"><img width="500" src="https://github.com/akshat46/FlyingFox/blob/v0.1/img/doc-tst-theme.png"></p>
-- Use `treestyletab/config.css` if you want static sidebar, and `treestyletab/config-hover.css` for hover sidebar.
+
+- Treestyletab types: 
+
+  - `treestyletab/config.css` for static sidebar 
+
+  - `treestyletab/config-hover.css` for hover sidebar.
+
 - Advanced > Extra style rule > 
   - Either paste your chosen css in the text area at the bottom 
   - or select "Load from File" and select the respective tst css file.
@@ -29,4 +35,4 @@ Here's what the different types of sidebars do:
 
 ### Sidebar Static
 <p align="center"><img width="500" src="https://github.com/akshat46/FlyingFox/blob/v0.1/img/demo-static.gif"</p>
-<p align="center">Permanently expanded. Can be toggled with a shortcut. ( `ctrl+shift+a` > TST > right top cogwheel > extension shortcuts)</p>
+<p align="center">Permanently expanded. Can be toggled with a shortcut. ( <code>ctrl+shift+a</code> > TST > right top cogwheel > extension shortcuts)</p>
