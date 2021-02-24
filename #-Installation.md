@@ -7,7 +7,9 @@ First of all, download flyingfox from release page.
 
 <p align="center"><img width="500" src="https://github.com/akshat46/FlyingFox/blob/v0.1/img/doc-profile-dir.png"></p>
 
-### Options: 
+### Options
+
+[See previews for all the options here](https://github.com/akshat46/FlyingFox/wiki) 
 
 The userChrome CSS has few options that can all be controlled using the webapp. Alternatively, you can also control them yourself by editing the `import` statements in `config.css` as described below(You can set them pretty much anywhere but doing it `config.css` keeps them well managed and prevents including unnecessary files since some options overwrite others). 
 
@@ -32,11 +34,13 @@ _**The lines with `+` in front should be included and, the ones with `-` should 
 
 - **Handle Window Controls**
   ```diff
+  + @import 'hide-tabline.css';
   + @import 'window-controls/wc-without-tabline.css';
   ```
 
 - **Handle Window Controls with patch for Windows10**
   ```diff
+  + @import 'hide-tabline.css';
   + @import 'window-controls/wc-without-tabline.css';
   + @import 'window-controls/wc-wt-windowspatch.css';
   ```
