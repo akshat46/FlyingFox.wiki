@@ -7,6 +7,48 @@ First of all, download flyingfox from release page.
 
 <p align="center"><img width="500" src="https://github.com/akshat46/FlyingFox/blob/v0.1/img/doc-profile-dir.png"></p>
 
+### Options: 
+
+The userChrome CSS has few options that can all be controlled using the webapp. Alternatively, you can also control them yourself by editing the `import` statements in `config.css` as described below(You can set them pretty much anywhere but doing it `config.css` keeps them well managed and prevents including unnecessary files since some options overwrite others). 
+
+_**The lines with `+` in front should be included and, the ones with `-` should NOT be included for the corresponding option to be set properly.**_
+
+- **Sidebar**
+  - Sidebar Hover
+    ```diff
+    + @import "userChrome-hover.css";
+    - @import "userChrome-static.css";
+    ```
+  - Sidebar Static
+    ```diff
+    - @import "userChrome-hover.css";
+    + @import "userChrome-static.css";
+    ```
+
+- **Handle Extension icons**
+  ```diff
+  + @import 'icons/extension-icons.css';
+  ```
+
+- **Handle Window Controls**
+  ```diff
+  + @import 'window-controls/wc-without-tabline.css';
+  ```
+
+- **Handle Window Controls with patch for Windows10**
+  ```diff
+  + @import 'window-controls/wc-without-tabline.css';
+  + @import 'window-controls/wc-wt-windowspatch.css';
+  ```
+
+- **Include horizontal tabline**
+  ```diff
+  - @import 'hide-tabline.css';
+  - @import 'window-controls/wc-without-tabline.css';
+  - @import 'window-controls/wc-wt-windowspatch.css';
+  ```
+_Please note that for now the window controls don't work well with horizontal tabline._
+
 ## treestyletab CSS
 
 - install treestyletab from [here](https://addons.mozilla.org/en-US/firefox/addon/tree-style-tab/)
@@ -26,13 +68,3 @@ First of all, download flyingfox from release page.
   - Either paste your chosen css in the text area at the bottom 
   - or select "Load from File" and select the respective tst css file.
 <p align="center"><img width="500" src="https://github.com/akshat46/FlyingFox/blob/v0.1/img/doc-tst-css.png"></p>
-
-Here's what the different types of sidebars do: 
-
-### Sidebar Hover
-<p align="center"><img width="500" src="https://github.com/akshat46/FlyingFox/blob/v0.1/img/demo-hover.gif"</p>
-<p align="center">Takes up the least space, expands when hovered.</p>
-
-### Sidebar Static
-<p align="center"><img width="500" src="https://github.com/akshat46/FlyingFox/blob/v0.1/img/demo-static.gif"</p>
-<p align="center">Permanently expanded. Can be toggled with a shortcut. ( <code>ctrl+shift+a</code> > TST > right top cogwheel > extension shortcuts)</p>
