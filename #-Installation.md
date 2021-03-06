@@ -5,7 +5,7 @@ First of all, download flyingfox from release page.
 - extract and copy `/user.js` file to your profile directory.
 - extract and copy `chrome/` directory in your userprofile folder. If you don't know where your profile directory is, type `about:support` in firefox urlbar and hit enter > look for `Profile Directory`. 
 
-<p align="center"><img width="500" src="https://github.com/akshat46/FlyingFox/blob/v0.1/img/doc-profile-dir.png"></p>
+<p align="center"><img width="500" src="https://github.com/akshat46/FlyingFox/blob/dev/img/doc-profile-dir.png"></p>
 
 ### Options
 
@@ -58,9 +58,9 @@ _Please note that for now the window controls don't work well with horizontal ta
 - install treestyletab from [here](https://addons.mozilla.org/en-US/firefox/addon/tree-style-tab/)
 - press `ctrl+shift+a`and go to treestyletab preferences.
 - Appearance > Sidebar Position > ~~select `left side` if you're using static sidebar, and `right side` if hover sidebar~~ **Make sure "Left Side" is selected**. 
-<p align="center"><img width="500" src="https://github.com/akshat46/FlyingFox/blob/v0.1/img/doc-tst-direction.png"></p>
+<p align="center"><img width="500" src="https://github.com/akshat46/FlyingFox/blob/dev/img/doc-tst-direction.png"></p>
 - Appearance > themes > `No Decoration` 
-<p align="center"><img width="500" src="https://github.com/akshat46/FlyingFox/blob/v0.1/img/doc-tst-theme.png"></p>
+<p align="center"><img width="500" src="https://github.com/akshat46/FlyingFox/blob/dev/img/doc-tst-theme.png"></p>
 
 - Treestyletab types: 
 
@@ -71,4 +71,4 @@ _Please note that for now the window controls don't work well with horizontal ta
 - Advanced > Extra style rule > 
   - Either paste your chosen css in the text area at the bottom 
   - or select "Load from File" and select the respective tst css file.
-<p align="center"><img width="500" src="https://github.com/akshat46/FlyingFox/blob/v0.1/img/doc-tst-css.png"></p>
+<p align="center"><img width="500" src="https://github.com/akshat46/FlyingFox/blob/dev/img/doc-tst-css.png"></p>
