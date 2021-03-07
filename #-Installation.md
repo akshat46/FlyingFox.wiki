@@ -32,26 +32,43 @@ _**The lines with `+` in front should be included and, the ones with `-` should 
   + @import 'icons/extension-icons.css';
   ```
 
-- **Handle Window Controls**
-  ```diff
-  + @import 'hide-tabline.css';
-  + @import 'window-controls/wc-without-tabline.css';
-  ```
-
-- **Handle Window Controls with patch for Windows10**
-  ```diff
-  + @import 'hide-tabline.css';
-  + @import 'window-controls/wc-without-tabline.css';
-  + @import 'window-controls/wc-wt-windowspatch.css';
-  ```
-
 - **Include horizontal tabline**
   ```diff
   - @import 'hide-tabline.css';
   - @import 'window-controls/wc-without-tabline.css';
   - @import 'window-controls/wc-wt-windowspatch.css';
   ```
-_Please note that for now the window controls don't work well with horizontal tabline._
+
+- **Window Controls**
+  - **Without Tabline**
+    - on **LEFT** side
+      ```diff
+      + @import 'hide-tabline.css';
+      + @import 'window-controls/wc-without-tabline.css';
+      ```
+    - on **RIGHT** side
+      ```diff
+      + @import 'hide-tabline.css';
+      + @import 'window-controls/wc-without-tabline-r.css';
+      ```
+    - either LEFT/RIGHT for **WINDOWS10** should also include this file
+      ```diff
+      + @import 'window-controls/wc-wt-windowspatch.css';
+      ```
+  - **With Tabline**
+    - on **LEFT** side
+      ```diff
+      - @import 'window-controls/wc-without-tabline.css';
+      - @import 'window-controls/wc-without-tabline-r.css';
+      - @import 'window-controls/wc-wt-windowspatch.css';
+      + @import 'window-controls/wc-with-tabline.css';
+      ```
+    - on **RIGHT** side
+      
+      _**WIP**_
+    - either LEFT/RIGHT for **WINDOWS10** should also include this file
+      
+      _**WIP:**_ Tabline with window controls has not been tested on windows so might not work.
 
 ## treestyletab CSS
 
