@@ -41,6 +41,9 @@ _**The lines with `+` in front should be included and, the ones with `-` should 
   ```
 
 - **Window Controls**
+
+  *Make sure under customize `Title bar` is unchecked.*
+
   - **Without Tabline**
     - on **LEFT** side
       ```diff
