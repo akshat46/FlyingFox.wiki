@@ -43,6 +43,8 @@ _**The lines with `+` in front should be included and, the ones with `-` should 
 - **Window Controls**
 
   *Make sure under customize `Title bar` is unchecked.*
+  
+  **_See [customize window-controls](https://github.com/akshat46/FlyingFox/wiki/5.-Window-Controls) for options to control window-controls positioning._**
 
   - **Without Tabline**
     - on **LEFT** side
